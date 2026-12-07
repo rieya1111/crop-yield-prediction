@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Good morning,"
+            android:textColor="@color/text_secondary"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Farmer"
+            android:textColor="@color/text_primary"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:cardBackgroundColor="@color/green_primary"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="0dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Your farm, at a glance"
+                    android:textColor="@color/white"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Healthy crops · Better decisions"
+                    android:textColor="@color/green_light"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:columnCount="2">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardCrop"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnWeight="1" android:layout_margin="6dp"
+                android:clickable="true" android:focusable="true"
+                app:cardBackgroundColor="@color/green_light"
+                app:cardCornerRadius="18dp" app:cardElevation="0dp">
+                <TextView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="110dp" android:gravity="center" android:padding="12dp"
+                    android:text="🌾\nCrop\nRecommendation"
+                    android:textColor="@color/green_dark" android:textSize="15sp" android:textStyle="bold" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYield"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnWeight="1" android:layout_margin="6dp"
+                android:clickable="true" android:focusable="true"
+                app:cardBackgroundColor="@color/green_light"
+                app:cardCornerRadius="18dp" app:cardElevation="0dp">
+                <TextView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="110dp" android:gravity="center" android:padding="12dp"
+                    android:text="📈\nYield\nPrediction"
+                    android:textColor="@color/green_dark" android:textSize="15sp" android:textStyle="bold" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardWeather"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnWeight="1" android:layout_margin="6dp"
+                android:clickable="true" android:focusable="true"
+                app:cardBackgroundColor="@color/green_light"
+                app:cardCornerRadius="18dp" app:cardElevation="0dp">
+                <TextView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="110dp" android:gravity="center" android:padding="12dp"
+                    android:text="⛅\nWeather\nAdvisory"
+                    android:textColor="@color/green_dark" android:textSize="15sp" android:textStyle="bold" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardSoil"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnWeight="1" android:layout_margin="6dp"
+                android:clickable="true" android:focusable="true"
+                app:cardBackgroundColor="@color/green_light"
+                app:cardCornerRadius="18dp" app:cardElevation="0dp">
+                <TextView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="110dp" android:gravity="center" android:padding="12dp"
+                    android:text="💧\nSoil\nMoisture"
+                    android:textColor="@color/green_dark" android:textSize="15sp" android:textStyle="bold" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardScheme"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnWeight="1" android:layout_margin="6dp"
+                android:clickable="true" android:focusable="true"
+                app:cardBackgroundColor="@color/green_light"
+                app:cardCornerRadius="18dp" app:cardElevation="0dp">
+                <TextView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="110dp" android:gravity="center" android:padding="12dp"
+                    android:text="📜\nGovernment\nSchemes"
+                    android:textColor="@color/green_dark" android:textSize="15sp" android:textStyle="bold" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardMarket"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnWeight="1" android:layout_margin="6dp"
+                android:clickable="true" android:focusable="true"
+                app:cardBackgroundColor="@color/green_light"
+                app:cardCornerRadius="18dp" app:cardElevation="0dp">
+                <TextView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="110dp" android:gravity="center" android:padding="12dp"
+                    android:text="🏪\nMarket\nPrices"
+                    android:textColor="@color/green_dark" android:textSize="15sp" android:textStyle="bold" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardAdvisory"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnSpan="2" android:layout_columnWeight="1"
+                android:layout_gravity="fill_horizontal" android:layout_margin="6dp"
+                android:clickable="true" android:focusable="true"
+                app:cardBackgroundColor="@color/green_light"
+                app:cardCornerRadius="18dp" app:cardElevation="0dp">
+                <TextView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="80dp" android:gravity="center" android:padding="12dp"
+                    android:text="🌱  Farm Advisory"
+                    android:textColor="@color/green_dark" android:textSize="15sp" android:textStyle="bold" />
+            </com.google.android.material.card.MaterialCardView>
+
+        </GridLayout>
+    </LinearLayout>
+</ScrollView>
